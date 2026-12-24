@@ -222,3 +222,6 @@ footer.site .fp2{margin-top:6px}
 @media(max-width:768px){.nav-links,.nav-call{display:none}.menu-btn{display:flex}.sticky-cta{left:0;right:0;bottom:0;height:60px;border-radius:0;font-size:17px;padding-bottom:env(safe-area-inset-bottom)}.sticky-cta .sc-txt{display:inline}.topbar .tb-l{display:none}.topbar .wrap{justify-content:center}body{padding-bottom:60px}.logo img{height:40px}.sec{padding:42px 0}.hero{padding:44px 0 48px}.pagehead{padding:40px 0 42px}.map-wrap,.map-sec.loc .map-wrap{padding-bottom:75%}}
 @media(max-width:560px){.svcref,.why,.why.cols2,.steps,.areas,.cardgrid{grid-template-columns:1fr}.wrap{padding:0 18px}.cta-row .btn{width:100%}.pcard img{aspect-ratio:16/9}footer.site .fgrid{grid-template-columns:1fr}.svcref-row .go{display:none}main p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Mobile menu trigger keyboard focus. */
+.menu-btn[data-menu-2a]:focus-visible{outline:2px solid #251f21;outline-offset:2px}
